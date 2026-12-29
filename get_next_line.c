@@ -27,7 +27,7 @@ char	*get_next_line(int fd)
 	}
 	returnline = get_swap(getline);
 	getline = get_update(getline);
-	if (!getline || getline[0] == '\0' || getline[0] == '\n')
+	if (!getline || getline[0] == '\0')
 	{
 		free(getline);
 		getline = NULL;
